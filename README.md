@@ -1,18 +1,15 @@
 # TaskFlow - Task Tracker with Supabase
 
-A full-stack task tracker built with React and
-[Supabase](https://supabase.com). Create an account, sign in from any device,
-and manage your tasks: add, complete, filter and delete. Tasks live in a real
-Postgres database and every user only ever sees their own, enforced by Row
-Level Security.
+A task tracker on Supabase. Sign in from any device and tasks live in a real Postgres database, where Row Level Security means each user only ever sees their own.
 
 **Live demo:** https://malakmo7amed309.github.io/task-tracker/
+
+![Screenshot](docs/screenshot.png)
 
 ## Features
 
 - Guest mode: try every control without an account (tasks saved in localStorage)
 - Edit task titles inline, search tasks, clear completed, progress bar
-
 - Email + password authentication (sign up, sign in, sign out) with Supabase
   Auth; email confirmation is disabled so demo accounts work instantly
 - Add, complete and delete tasks, synced to a Postgres database
@@ -32,16 +29,6 @@ Level Security.
   Security
 - `@supabase/supabase-js` client
 - Plain modern CSS (custom properties, flexbox)
-
-## Screenshots
-
-| Sign in | Task list |
-| --- | --- |
-| ![Sign in](docs/screenshot-auth.png) | ![Task list](docs/screenshot-list.png) |
-
-| Mobile |
-| --- |
-| ![Mobile](docs/screenshot-mobile.png) |
 
 ## Database setup
 
